@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyThreadPool", "MyThreadPool\MyThreadPool.csproj", "{AEFE0005-4241-45EC-AD5B-EEA62C8FEDF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyThreadPool.Test", "MyThreadPool.Test\MyThreadPool.Test.csproj", "{97604C02-CB15-AF40-BF15-258D1E124543}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AEFE0005-4241-45EC-AD5B-EEA62C8FEDF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEFE0005-4241-45EC-AD5B-EEA62C8FEDF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEFE0005-4241-45EC-AD5B-EEA62C8FEDF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEFE0005-4241-45EC-AD5B-EEA62C8FEDF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97604C02-CB15-AF40-BF15-258D1E124543}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97604C02-CB15-AF40-BF15-258D1E124543}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97604C02-CB15-AF40-BF15-258D1E124543}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97604C02-CB15-AF40-BF15-258D1E124543}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {746332C7-B9F7-4490-9EDE-487CDF0155E2}
+	EndGlobalSection
+EndGlobal
